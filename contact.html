@@ -31,11 +31,12 @@
             </div>
         </div>
     </nav>
-    <h1>Contact</h1>
+    <h1 class="d-flex justify-content-center">Contact</h1>
 
  </header>
 
 <main>
+    <div class="d-flex justify-content-center">
     <form>
         
         <label for="nom">Nom:</label><br>
@@ -47,31 +48,21 @@
         <label for="age">Âge:</label><br>
         <input type="number" name="age" id="age" min="0" max="120" required> <br>
 
-        <label for="Arrondissement">Arrondissement:</label><br>
-        <select name="Arrondissement" id="Arrondissement">
-            <option value="1">1er</option>
-            <option value="2">2eme</option>
-            <option value="3">3eme</option>
-            <option value="4">4eme</option>
-            <option value="5">5eme</option>
-            <option value="6">6eme</option>
-            <option value="7">7eme</option>
-            <option value="8">8eme</option>
-            <option value="9">9eme</option>
-            <option value="10">10eme</option>
-            <option value="11">11eme</option>
-            <option value="12">12eme</option>
-            <option value="13">13eme</option>
-            <option value="14">14eme</option>
-            <option value="15">15eme</option>
-            <option value="16">16eme</option>
-
-        </select><br>
+        <div class="input-group mt-3">
+  <label class="input-group-text" for="ville">Ville</label>
+  <select class="form-control" id="ville">
+    <option selected>Paris 1er</option>
+    <option value="1">Paris 2eme</option>
+    <option value="2">Paris 3eme</option>
+    <option value="3">Paris 4eme</option>
+    <option value="4">Paris 5eme</option>
+  </select>
+</div><br>
         
         
         <label for="ineteret">Intéret:</label><br>
         <choix>
-        <div class="form-field">
+        <div>
   <input type="checkbox" id="checkLabel" class="check" />
   <label for="checkLabel">Formation</label>
     <input type="checkbox" id="checkLabel" class="check" />
@@ -97,6 +88,7 @@
 
         <button type="submit">Envoyer</button>
     </form>
+    </div>
  </main>
 
 <footer>
