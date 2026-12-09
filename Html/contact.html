@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/style.css">
+    <title>contact</title>
+</head>
+<body>
+<header>
+    <h1>Contact</h1>
+    <nav>
+    <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="projets.html">Projets</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    </ul>
+ </nav>
+
+ </header>
+
+<main>
+    <form>
+        
+        <label for="nom">Nom:</label><br>
+        <input type="text" name="nom" id="nom" required> <br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" id="email" required> <br>
+
+        <label for="age">Âge:</label><br>
+        <input type="number" name="age" id="age" min="0" max="120" required> <br>
+
+        <label for="Arrondissement">Arrondissement:</label><br>
+        <select name="Arrondissement" id="Arrondissement">
+            <option value="1">1er</option>
+            <option value="2">2eme</option>
+            <option value="3">3eme</option>
+            <option value="4">4eme</option>
+            <option value="5">5eme</option>
+            <option value="6">6eme</option>
+            <option value="7">7eme</option>
+            <option value="8">8eme</option>
+            <option value="9">9eme</option>
+            <option value="10">10eme</option>
+            <option value="11">11eme</option>
+            <option value="12">12eme</option>
+            <option value="13">13eme</option>
+            <option value="14">14eme</option>
+            <option value="15">15eme</option>
+            <option value="16">16eme</option>
+
+        </select><br>
+        
+        
+        <label for="ineteret">Intéret:</label><br>
+        <choix>
+        <input type="checkbox" name="formation" id="formation" for="formation">Une formation </label><br>
+        <input type="checkbox" name="development" id="development" for="development">Du développement </label><br>
+        <input type="checkbox" name="autre" id="autre" for="autre">Autre </label><br>
+        </choix>
+
+        <label for="genre">Genre:</label><br>
+        <choix>
+        <input type="radio" name="genre" id="homme" for="Homme">Homme </label><br>
+        <input type="radio" name="genre" id="femme" for="Femme">Femme </label><br>
+        </choix>
+        <label for="message">Message:</label><br>
+        <textarea name="message" id="message" rows="4" cols="50"></textarea><br>
+
+        <button type="submit">Envoyer</button>
+    </form>
+ </main>
+
+<footer>
+ </footer>
+      
+    
+</body>
+</html>
